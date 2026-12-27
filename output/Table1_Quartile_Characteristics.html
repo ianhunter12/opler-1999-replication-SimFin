@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+
+
+</head>
+<body>
+<div id="galurduopo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+  <style>#galurduopo table {
+  font-family: 'Times New Roman', system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#galurduopo thead, #galurduopo tbody, #galurduopo tfoot, #galurduopo tr, #galurduopo td, #galurduopo th {
+  border-style: none;
+}
+
+#galurduopo p {
+  margin: 0;
+  padding: 0;
+}
+
+#galurduopo .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333333;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #FFFFFF;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #000000;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #000000;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#galurduopo .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#galurduopo .gt_title {
+  color: #333333;
+  font-size: 125%;
+  font-weight: initial;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #FFFFFF;
+  border-bottom-width: 0;
+}
+
+#galurduopo .gt_subtitle {
+  color: #333333;
+  font-size: 85%;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #FFFFFF;
+  border-top-width: 0;
+}
+
+#galurduopo .gt_heading {
+  background-color: #FFFFFF;
+  text-align: left;
+  border-bottom-color: #FFFFFF;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#galurduopo .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#galurduopo .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#galurduopo .gt_col_heading {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: bold;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#galurduopo .gt_column_spanner_outer {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: bold;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#galurduopo .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#galurduopo .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#galurduopo .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#galurduopo .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#galurduopo .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#galurduopo .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#galurduopo .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#galurduopo .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#galurduopo .gt_row {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#galurduopo .gt_stub {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#galurduopo .gt_stub_row_group {
+  color: #333333;
+  background-color: #FFFFFF;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#galurduopo .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#galurduopo .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#galurduopo .gt_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#galurduopo .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#galurduopo .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#galurduopo .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#galurduopo .gt_grand_summary_row {
+  color: #333333;
+  background-color: #FFFFFF;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#galurduopo .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#galurduopo .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#galurduopo .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#galurduopo .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#galurduopo .gt_footnotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#galurduopo .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#galurduopo .gt_sourcenotes {
+  color: #333333;
+  background-color: #FFFFFF;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#galurduopo .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#galurduopo .gt_left {
+  text-align: left;
+}
+
+#galurduopo .gt_center {
+  text-align: center;
+}
+
+#galurduopo .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#galurduopo .gt_font_normal {
+  font-weight: normal;
+}
+
+#galurduopo .gt_font_bold {
+  font-weight: bold;
+}
+
+#galurduopo .gt_font_italic {
+  font-style: italic;
+}
+
+#galurduopo .gt_super {
+  font-size: 65%;
+}
+
+#galurduopo .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#galurduopo .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#galurduopo .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#galurduopo .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#galurduopo .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#galurduopo .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#galurduopo .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#galurduopo .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#galurduopo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+  <table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="7" class="gt_heading gt_title gt_font_normal" style><span class='gt_from_md'><strong>Table 1: Firm Characteristics by Cash / Net Assets Quartiles</strong></span></td>
+    </tr>
+    <tr class="gt_heading">
+      <td colspan="7" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style>Means and [medians] across annual cash ratio quartiles with clustered Q4 vs. Q1 t-statistics (2021–2024, N = 8,331)</td>
+    </tr>
+    <tr class="gt_col_headings gt_spanner_row">
+      <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="Variable">Variable</th>
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="4" scope="colgroup" id="Cash-/-Net-Assets-Quartiles-(Annual-Sorts)">
+        <div class="gt_column_spanner">Cash / Net Assets Quartiles (Annual Sorts)</div>
+      </th>
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="Q4-vs.-Q1-Comparison">
+        <div class="gt_column_spanner">Q4 vs. Q1 Comparison</div>
+      </th>
+    </tr>
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Q1">First Quartile</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Q2">Second Quartile</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Q3">Third Quartile</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Q4">Fourth Quartile</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="Diff-(Q4---Q1)">Diff (Q4 - Q1)</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="t-statistic">t-statistic</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="Variable" class="gt_row gt_left">Cash / Net Assets</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.022<br>[0.021]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.092<br>[0.089]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.287<br>[0.258]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>2.284<br>[1.360]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">2.261***</td>
+<td headers="t-statistic" class="gt_row gt_center">(31.88)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Log (Cash / Net Assets)</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>-4.117<br>[-3.867]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>-2.439<br>[-2.423]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>-1.325<br>[-1.355]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.464<br>[0.308]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">4.581***</td>
+<td headers="t-statistic" class="gt_row gt_center">(110.75)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Cash / Total Assets (BKS 2009)</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.022<br>[0.021]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.084<br>[0.081]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.217<br>[0.205]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.596<br>[0.576]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">0.574***</td>
+<td headers="t-statistic" class="gt_row gt_center">(104.16)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Market-to-Book Ratio</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>1.741<br>[1.373]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>2.045<br>[1.546]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>2.663<br>[1.906]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>3.377<br>[2.526]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">1.636***</td>
+<td headers="t-statistic" class="gt_row gt_center">(16.24)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Firm Size (Log Real Assets)</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>21.866<br>[21.856]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>21.708<br>[21.779]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>21.011<br>[20.975]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>19.843<br>[19.879]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-2.023***</td>
+<td headers="t-statistic" class="gt_row gt_center">(-23.00)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Cash Flow / Net Assets</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.062<br>[0.067]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.052<br>[0.074]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.011<br>[0.073]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>-0.816<br>[-0.363]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-0.878***</td>
+<td headers="t-statistic" class="gt_row gt_center">(-21.42)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Net Working Capital / Net Assets</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.051<br>[0.032]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.045<br>[0.038]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.028<br>[0.029]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>-0.242<br>[-0.111]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-0.294***</td>
+<td headers="t-statistic" class="gt_row gt_center">(-15.69)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Capital Expenditures / Net Assets</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.039<br>[0.025]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.035<br>[0.024]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.041<br>[0.025]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.050<br>[0.028]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">0.012***</td>
+<td headers="t-statistic" class="gt_row gt_center">(5.01)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Total Leverage</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.342<br>[0.315]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.299<br>[0.269]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.218<br>[0.159]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.154<br>[0.005]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-0.187***</td>
+<td headers="t-statistic" class="gt_row gt_center">(-16.20)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">R&amp;D / Sales</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.013<br>[0.000]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.041<br>[0.000]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.106<br>[0.021]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.442<br>[0.286]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">0.428***</td>
+<td headers="t-statistic" class="gt_row gt_center">(29.64)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Dividend Payer Indicator</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.539<br>[1.000]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.503<br>[1.000]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.330<br>[0.000]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.091<br>[0.000]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-0.448***</td>
+<td headers="t-statistic" class="gt_row gt_center">(-21.48)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Industry Cash Flow Volatility</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.047<br>[0.041]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.051<br>[0.047]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.060<br>[0.055]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.088<br>[0.085]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">0.042**</td>
+<td headers="t-statistic" class="gt_row gt_center">(2.36)</td></tr>
+    <tr><td headers="Variable" class="gt_row gt_left">Regulated Industry Indicator</td>
+<td headers="Q1" class="gt_row gt_center"><span class='gt_from_md'>0.064<br>[0.000]</span></td>
+<td headers="Q2" class="gt_row gt_center"><span class='gt_from_md'>0.042<br>[0.000]</span></td>
+<td headers="Q3" class="gt_row gt_center"><span class='gt_from_md'>0.037<br>[0.000]</span></td>
+<td headers="Q4" class="gt_row gt_center"><span class='gt_from_md'>0.009<br>[0.000]</span></td>
+<td headers="Diff-(Q4---Q1)" class="gt_row gt_center">-0.055</td>
+<td headers="t-statistic" class="gt_row gt_center">(-1.42)</td></tr>
+  </tbody>
+  <tfoot>
+    <tr class="gt_sourcenotes">
+      <td class="gt_sourcenote" colspan="7"><span class='gt_from_md'><em>Notes:</em> Medians are reported in brackets <code>[ ]</code> beneath sample means. <em>t</em>-statistics in parentheses test the equality of Q4 and Q1 means, clustered at the firm level for firm-varying metrics and at the industry level for Industry Cash Flow Volatility and the Regulated Industry Indicator. *** p &lt; 0.01, ** p &lt; 0.05, * p &lt; 0.10.</span></td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+</body>
+</html>

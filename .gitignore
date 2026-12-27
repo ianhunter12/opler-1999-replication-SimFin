@@ -1,0 +1,19 @@
+# API keys and environment files
+.env
+*.Renviron
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# R history, session data, and temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large raw data downloads (keep scripts, ignore huge CSV/Parquet files)
+data/raw/
+*.csv
+*.parquet
